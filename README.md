@@ -12,7 +12,7 @@ V12 Labs is an AI transformation partner and senior AI engineering studio in Hyd
 
 ## Selected work
 
-- **Cypress Lawn** — accounting platform rebuild
+- **Accounting application rebuild** — business-critical internal accounting application, client unnamed
 - **Twelve Care** — patient app and clinician dashboard, with a 5.0 verified [Clutch](https://clutch.co/profile/v12-labs) review
 - **VocalDesk** — AI phone-agent platform
 
